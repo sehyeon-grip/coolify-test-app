@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    environment:
+      - PORT=8000
+      - APP_NAME=coolify-test-app
+      - APP_MESSAGE=Coolify 배포 성공! 🎉
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
